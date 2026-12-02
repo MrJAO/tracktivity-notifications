@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-02T00:19:04.933Z",
+  "lastChecked": "2026-12-02T12:39:41.926Z",
   "listings": [
     {
       "exchange": "Kraken",
@@ -305,6 +305,26 @@
       "exchange": "Kraken",
       "symbol": "XTENUSD",
       "detectedAt": "2026-11-30T00:19:05.221Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-MEME2",
+      "detectedAt": "2026-12-02T12:39:41.575Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-RITUAL",
+      "detectedAt": "2026-12-02T12:39:41.575Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XBRKB-USDC",
+      "detectedAt": "2026-12-02T12:39:41.886Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XMSFT-USDC",
+      "detectedAt": "2026-12-02T12:39:41.886Z"
     }
   ]
 }
