@@ -1,11 +1,6 @@
 {
-  "lastChecked": "2026-12-03T00:19:05.001Z",
+  "lastChecked": "2026-12-03T12:39:41.942Z",
   "listings": [
-    {
-      "exchange": "Kraken",
-      "symbol": "EURCVUSD",
-      "detectedAt": "2026-11-03T00:19:05.205Z"
-    },
     {
       "exchange": "Kraken",
       "symbol": "EURCVEUR",
@@ -325,6 +320,21 @@
       "exchange": "Okx",
       "symbol": "XMSFT-USDC",
       "detectedAt": "2026-12-02T12:39:41.886Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XJNJ-USDC",
+      "detectedAt": "2026-12-03T12:39:41.880Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XLLY-USDC",
+      "detectedAt": "2026-12-03T12:39:41.880Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XTSM-USDC",
+      "detectedAt": "2026-12-03T12:39:41.880Z"
     }
   ]
 }
