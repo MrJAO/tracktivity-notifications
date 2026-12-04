@@ -1,26 +1,6 @@
 {
-  "lastChecked": "2026-12-04T00:19:04.923Z",
+  "lastChecked": "2026-12-04T12:39:41.965Z",
   "listings": [
-    {
-      "exchange": "Kraken",
-      "symbol": "ETHEURCV",
-      "detectedAt": "2026-11-04T00:19:05.261Z"
-    },
-    {
-      "exchange": "Kraken",
-      "symbol": "EURCVUSDC",
-      "detectedAt": "2026-11-04T00:19:05.261Z"
-    },
-    {
-      "exchange": "Kraken",
-      "symbol": "KORUSD",
-      "detectedAt": "2026-11-04T00:19:05.261Z"
-    },
-    {
-      "exchange": "Kraken",
-      "symbol": "XBTEURCV",
-      "detectedAt": "2026-11-04T00:19:05.262Z"
-    },
     {
       "exchange": "Okx",
       "symbol": "XASML-USDC",
@@ -330,6 +310,26 @@
       "exchange": "Okx",
       "symbol": "XTSM-USDC",
       "detectedAt": "2026-12-03T12:39:41.880Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-STABLE",
+      "detectedAt": "2026-12-04T12:39:41.543Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XCSCO-USDC",
+      "detectedAt": "2026-12-04T12:39:41.827Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XKO-USDC",
+      "detectedAt": "2026-12-04T12:39:41.827Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XPLTR-USDC",
+      "detectedAt": "2026-12-04T12:39:41.827Z"
     }
   ]
 }
