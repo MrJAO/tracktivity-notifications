@@ -1,11 +1,6 @@
 {
-  "lastChecked": "2026-12-03T12:39:41.942Z",
+  "lastChecked": "2026-12-04T00:19:04.923Z",
   "listings": [
-    {
-      "exchange": "Kraken",
-      "symbol": "EURCVEUR",
-      "detectedAt": "2026-11-03T12:39:42.290Z"
-    },
     {
       "exchange": "Kraken",
       "symbol": "ETHEURCV",
