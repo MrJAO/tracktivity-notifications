@@ -1,11 +1,6 @@
 {
-  "lastChecked": "2026-12-05T00:19:04.862Z",
+  "lastChecked": "2026-12-05T12:39:41.957Z",
   "listings": [
-    {
-      "exchange": "Upbit",
-      "symbol": "KRW-CARDS",
-      "detectedAt": "2026-11-05T12:39:41.921Z"
-    },
     {
       "exchange": "Coinbase",
       "symbol": "CARD-USD",
