@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-07T00:19:05.259Z",
+  "lastChecked": "2026-12-07T12:39:42.147Z",
   "listings": [
     {
       "exchange": "Okx",
@@ -310,6 +310,11 @@
       "exchange": "Okx",
       "symbol": "XPLTR-USDC",
       "detectedAt": "2026-12-04T12:39:41.827Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-STRK",
+      "detectedAt": "2026-12-07T12:39:41.796Z"
     }
   ]
 }
