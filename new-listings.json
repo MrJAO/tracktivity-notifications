@@ -1,11 +1,6 @@
 {
-  "lastChecked": "2026-12-06T12:39:42.011Z",
+  "lastChecked": "2026-12-07T00:19:05.259Z",
   "listings": [
-    {
-      "exchange": "Coinbase",
-      "symbol": "CARD-USD",
-      "detectedAt": "2026-11-07T00:19:04.262Z"
-    },
     {
       "exchange": "Okx",
       "symbol": "XBSP-USDC",
