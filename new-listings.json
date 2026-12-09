@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-08T12:39:42.050Z",
+  "lastChecked": "2026-12-09T00:19:04.934Z",
   "listings": [
     {
       "exchange": "Okx",
@@ -325,6 +325,11 @@
       "exchange": "Kraken",
       "symbol": "VERONAUSD",
       "detectedAt": "2026-12-08T00:19:05.030Z"
+    },
+    {
+      "exchange": "Kraken",
+      "symbol": "STRNUSD",
+      "detectedAt": "2026-12-09T00:19:04.934Z"
     }
   ]
 }
