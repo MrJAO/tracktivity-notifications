@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-09T00:19:04.934Z",
+  "lastChecked": "2026-12-09T12:39:41.943Z",
   "listings": [
     {
       "exchange": "Okx",
@@ -330,6 +330,21 @@
       "exchange": "Kraken",
       "symbol": "STRNUSD",
       "detectedAt": "2026-12-09T00:19:04.934Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-IOTX",
+      "detectedAt": "2026-12-09T12:39:41.598Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-CLEAR",
+      "detectedAt": "2026-12-09T12:39:41.598Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "STRN-USDT",
+      "detectedAt": "2026-12-09T12:39:41.903Z"
     }
   ]
 }
