@@ -1,11 +1,6 @@
 {
-  "lastChecked": "2026-12-09T12:39:41.943Z",
+  "lastChecked": "2026-12-10T00:19:04.999Z",
   "listings": [
-    {
-      "exchange": "Okx",
-      "symbol": "XBSP-USDC",
-      "detectedAt": "2026-11-09T12:39:42.127Z"
-    },
     {
       "exchange": "Upbit",
       "symbol": "KRW-HYPE",
@@ -345,6 +340,21 @@
       "exchange": "Okx",
       "symbol": "STRN-USDT",
       "detectedAt": "2026-12-09T12:39:41.903Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "STRN-EUR",
+      "detectedAt": "2026-12-10T00:19:04.955Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "STRN-TRY",
+      "detectedAt": "2026-12-10T00:19:04.955Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "STRN-USDC",
+      "detectedAt": "2026-12-10T00:19:04.955Z"
     }
   ]
 }
