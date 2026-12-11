@@ -1,36 +1,6 @@
 {
-  "lastChecked": "2026-12-10T12:39:42.012Z",
+  "lastChecked": "2026-12-11T00:19:04.819Z",
   "listings": [
-    {
-      "exchange": "Upbit",
-      "symbol": "KRW-HYPE",
-      "detectedAt": "2026-11-10T12:39:42.049Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XABBV-USDT",
-      "detectedAt": "2026-11-10T12:39:42.339Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XNVDL-USDT",
-      "detectedAt": "2026-11-10T12:39:42.339Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XSKDD-USDT",
-      "detectedAt": "2026-11-10T12:39:42.339Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XSKUU-USDT",
-      "detectedAt": "2026-11-10T12:39:42.339Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XORCL-USDC",
-      "detectedAt": "2026-11-10T12:39:42.339Z"
-    },
     {
       "exchange": "Okx",
       "symbol": "XADI-USDT",
