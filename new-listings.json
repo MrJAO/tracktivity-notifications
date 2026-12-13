@@ -1,31 +1,6 @@
 {
-  "lastChecked": "2026-12-12T12:39:41.844Z",
+  "lastChecked": "2026-12-13T00:19:04.739Z",
   "listings": [
-    {
-      "exchange": "Okx",
-      "symbol": "XCEG-USDT",
-      "detectedAt": "2026-11-12T12:39:42.890Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XCVNA-USDT",
-      "detectedAt": "2026-11-12T12:39:42.890Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XFLEX-USDT",
-      "detectedAt": "2026-11-12T12:39:42.891Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XGE-USDT",
-      "detectedAt": "2026-11-12T12:39:42.891Z"
-    },
-    {
-      "exchange": "Coinbase",
-      "symbol": "PEARL-USD",
-      "detectedAt": "2026-11-13T00:19:04.389Z"
-    },
     {
       "exchange": "Kraken",
       "symbol": "PEARLUSD",
