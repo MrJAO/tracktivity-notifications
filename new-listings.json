@@ -1,16 +1,6 @@
 {
-  "lastChecked": "2026-12-13T00:19:04.739Z",
+  "lastChecked": "2026-12-13T12:39:42.124Z",
   "listings": [
-    {
-      "exchange": "Kraken",
-      "symbol": "PEARLUSD",
-      "detectedAt": "2026-11-13T00:19:05.375Z"
-    },
-    {
-      "exchange": "Upbit",
-      "symbol": "KRW-SANC",
-      "detectedAt": "2026-11-13T12:39:41.873Z"
-    },
     {
       "exchange": "Okx",
       "symbol": "XGILD-USDT",
