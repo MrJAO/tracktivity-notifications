@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-15T00:19:04.956Z",
+  "lastChecked": "2026-12-15T12:39:41.886Z",
   "listings": [
     {
       "exchange": "Okx",
@@ -240,6 +240,11 @@
       "exchange": "Kraken",
       "symbol": "SN53USD",
       "detectedAt": "2026-12-15T00:19:04.955Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-BNB",
+      "detectedAt": "2026-12-15T12:39:41.539Z"
     }
   ]
 }
