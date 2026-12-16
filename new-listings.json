@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-15T12:39:41.886Z",
+  "lastChecked": "2026-12-16T00:19:04.881Z",
   "listings": [
     {
       "exchange": "Okx",
@@ -245,6 +245,31 @@
       "exchange": "Upbit",
       "symbol": "KRW-BNB",
       "detectedAt": "2026-12-15T12:39:41.539Z"
+    },
+    {
+      "exchange": "Coinbase",
+      "symbol": "NEAR-INR",
+      "detectedAt": "2026-12-16T00:19:04.306Z"
+    },
+    {
+      "exchange": "Coinbase",
+      "symbol": "HYPE-INR",
+      "detectedAt": "2026-12-16T00:19:04.306Z"
+    },
+    {
+      "exchange": "Coinbase",
+      "symbol": "SUI-INR",
+      "detectedAt": "2026-12-16T00:19:04.306Z"
+    },
+    {
+      "exchange": "Coinbase",
+      "symbol": "XRP-INR",
+      "detectedAt": "2026-12-16T00:19:04.306Z"
+    },
+    {
+      "exchange": "Coinbase",
+      "symbol": "DOGE-INR",
+      "detectedAt": "2026-12-16T00:19:04.306Z"
     }
   ]
 }
