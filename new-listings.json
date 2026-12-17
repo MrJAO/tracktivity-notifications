@@ -1,16 +1,6 @@
 {
-  "lastChecked": "2026-12-16T12:39:41.787Z",
+  "lastChecked": "2026-12-17T00:19:04.857Z",
   "listings": [
-    {
-      "exchange": "Okx",
-      "symbol": "XTTWO-USDC",
-      "detectedAt": "2026-11-16T12:39:42.352Z"
-    },
-    {
-      "exchange": "Kraken",
-      "symbol": "XLAUSD",
-      "detectedAt": "2026-11-16T12:39:42.388Z"
-    },
     {
       "exchange": "Kraken",
       "symbol": "INFIUSD",
