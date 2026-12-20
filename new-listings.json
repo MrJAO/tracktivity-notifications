@@ -1,36 +1,6 @@
 {
-  "lastChecked": "2026-12-19T12:39:41.778Z",
+  "lastChecked": "2026-12-20T00:19:05.173Z",
   "listings": [
-    {
-      "exchange": "Okx",
-      "symbol": "XKSTR-USDT",
-      "detectedAt": "2026-11-19T12:39:42.198Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XMINIMAX-USDT",
-      "detectedAt": "2026-11-19T12:39:42.198Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XMSTU-USDT",
-      "detectedAt": "2026-11-19T12:39:42.198Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XSECZ-USDT",
-      "detectedAt": "2026-11-19T12:39:42.198Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XTLT-USDT",
-      "detectedAt": "2026-11-19T12:39:42.198Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XZHONGJI-USDT",
-      "detectedAt": "2026-11-19T12:39:42.198Z"
-    },
     {
       "exchange": "Okx",
       "symbol": "XANT-USDT",
