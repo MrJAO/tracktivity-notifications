@@ -1,21 +1,6 @@
 {
-  "lastChecked": "2026-12-20T00:19:05.173Z",
+  "lastChecked": "2026-12-20T12:39:41.733Z",
   "listings": [
-    {
-      "exchange": "Okx",
-      "symbol": "XANT-USDT",
-      "detectedAt": "2026-11-20T00:19:05.415Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XANT-USDC",
-      "detectedAt": "2026-11-20T00:19:05.415Z"
-    },
-    {
-      "exchange": "Kraken",
-      "symbol": "BFIUSD",
-      "detectedAt": "2026-11-20T00:19:05.466Z"
-    },
     {
       "exchange": "Upbit",
       "symbol": "KRW-ON",
