@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-21T00:19:04.870Z",
+  "lastChecked": "2026-12-21T12:39:41.729Z",
   "listings": [
     {
       "exchange": "Upbit",
@@ -200,6 +200,11 @@
       "exchange": "Okx",
       "symbol": "XMEITUAN-USDT",
       "detectedAt": "2026-12-18T12:39:41.761Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "USDT-BRL1",
+      "detectedAt": "2026-12-21T12:39:41.660Z"
     }
   ]
 }
