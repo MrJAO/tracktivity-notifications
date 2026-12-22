@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-22T00:19:04.980Z",
+  "lastChecked": "2026-12-22T12:39:42.039Z",
   "listings": [
     {
       "exchange": "Upbit",
@@ -210,6 +210,26 @@
       "exchange": "Kraken",
       "symbol": "WTICUSD",
       "detectedAt": "2026-12-22T00:19:04.979Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XJD-USDT",
+      "detectedAt": "2026-12-22T12:39:41.996Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XMELI-USDT",
+      "detectedAt": "2026-12-22T12:39:41.996Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XOXY-USDT",
+      "detectedAt": "2026-12-22T12:39:41.996Z"
+    },
+    {
+      "exchange": "Okx",
+      "symbol": "XTENCENT-USDT",
+      "detectedAt": "2026-12-22T12:39:41.996Z"
     }
   ]
 }
