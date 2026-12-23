@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23T00:19:04.827Z",
+  "lastChecked": "2026-12-23T12:39:41.696Z",
   "listings": [
     {
       "exchange": "Upbit",
@@ -230,6 +230,11 @@
       "exchange": "Okx",
       "symbol": "XTENCENT-USDT",
       "detectedAt": "2026-12-22T12:39:41.996Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-DIA",
+      "detectedAt": "2026-12-23T12:39:41.372Z"
     }
   ]
 }
