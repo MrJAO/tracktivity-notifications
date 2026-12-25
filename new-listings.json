@@ -1,11 +1,6 @@
 {
-  "lastChecked": "2026-12-24T12:39:41.806Z",
+  "lastChecked": "2026-12-25T00:19:04.885Z",
   "listings": [
-    {
-      "exchange": "Upbit",
-      "symbol": "KRW-ON",
-      "detectedAt": "2026-11-24T12:39:41.837Z"
-    },
     {
       "exchange": "Upbit",
       "symbol": "KRW-HAEDAL",
