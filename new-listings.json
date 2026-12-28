@@ -1,11 +1,6 @@
 {
-  "lastChecked": "2026-12-27T12:39:41.807Z",
+  "lastChecked": "2026-12-28T00:19:04.666Z",
   "listings": [
-    {
-      "exchange": "Upbit",
-      "symbol": "KRW-HAEDAL",
-      "detectedAt": "2026-11-27T12:39:41.878Z"
-    },
     {
       "exchange": "Kraken",
       "symbol": "XTENUSD",
