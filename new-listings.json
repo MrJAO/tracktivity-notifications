@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-29T00:19:04.838Z",
+  "lastChecked": "2026-12-29T12:39:41.903Z",
   "listings": [
     {
       "exchange": "Kraken",
@@ -225,6 +225,11 @@
       "exchange": "Upbit",
       "symbol": "KRW-DIA",
       "detectedAt": "2026-12-23T12:39:41.372Z"
+    },
+    {
+      "exchange": "Upbit",
+      "symbol": "KRW-ICNT",
+      "detectedAt": "2026-12-29T12:39:41.578Z"
     }
   ]
 }
