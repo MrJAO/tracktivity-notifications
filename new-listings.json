@@ -1,26 +1,6 @@
 {
-  "lastChecked": "2027-01-01T00:19:04.818Z",
+  "lastChecked": "2027-01-01T12:39:41.899Z",
   "listings": [
-    {
-      "exchange": "Upbit",
-      "symbol": "KRW-MEME2",
-      "detectedAt": "2026-12-02T12:39:41.575Z"
-    },
-    {
-      "exchange": "Upbit",
-      "symbol": "KRW-RITUAL",
-      "detectedAt": "2026-12-02T12:39:41.575Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XBRKB-USDC",
-      "detectedAt": "2026-12-02T12:39:41.886Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XMSFT-USDC",
-      "detectedAt": "2026-12-02T12:39:41.886Z"
-    },
     {
       "exchange": "Okx",
       "symbol": "XJNJ-USDC",
