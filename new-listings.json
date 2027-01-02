@@ -1,21 +1,6 @@
 {
-  "lastChecked": "2027-01-02T00:19:04.753Z",
+  "lastChecked": "2027-01-02T12:39:41.930Z",
   "listings": [
-    {
-      "exchange": "Okx",
-      "symbol": "XJNJ-USDC",
-      "detectedAt": "2026-12-03T12:39:41.880Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XLLY-USDC",
-      "detectedAt": "2026-12-03T12:39:41.880Z"
-    },
-    {
-      "exchange": "Okx",
-      "symbol": "XTSM-USDC",
-      "detectedAt": "2026-12-03T12:39:41.880Z"
-    },
     {
       "exchange": "Upbit",
       "symbol": "KRW-STABLE",
